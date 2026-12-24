@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build binaries
+        run: make all
+
+      - name: Run unit tests
+        run: make test
+
+      - name: Run ASan + UBSan unit tests
+        run: make asan
+
+      - name: Run proxy-based E1-E6 end-to-end tests
+        run: bash scripts/run_e2e.sh

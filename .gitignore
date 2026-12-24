@@ -1,0 +1,21 @@
+# Excluded per user request
+PRD_rtp_udp_audio_streamer.md
+rtp-audio-streamer/walkthrough.md
+
+# C build outputs & audio
+rtp-audio-streamer/build/
+rtp-audio-streamer/sender
+rtp-audio-streamer/receiver
+*.o
+*.d
+*.wav
+
+# Next.js
+showcase/node_modules/
+showcase/.next/
+showcase/out/
+showcase/.env*
+
+# macOS
+.DS_Store
+*.dSYM/

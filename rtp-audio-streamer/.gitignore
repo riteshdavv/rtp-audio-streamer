@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+*.o
+*.d
+sender
+receiver
+test_rtp
+test_wav
+test_stats
+test_jitter
+
+# Generated or large audio files
+*.wav
+
+# macOS / editor
+.DS_Store
+*.dSYM/
